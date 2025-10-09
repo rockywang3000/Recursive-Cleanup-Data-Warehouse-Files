@@ -1,0 +1,17 @@
+# 9/2022
+# Format: Absolute Linux path : # of seconds; 
+# If the paths have overlap policies, the program will apply the stricter policy
+# The program keep the directories, only move old files
+
+# 1 day = 3600 x 24hour = 86400 seconds
+# 1 month = 30 days x 86400 = 2592000 seconds
+# 6 months = 6 x 2592000 = 15552000 seconds
+
+# This line defines the Archive location and storage time
+# Once a zip file is moved into the archive_folder, it gets deleted once the storage time is passed 
+/home/hehe/cleanup_files/archive_folder : 2592000
+
+# The following lines define interested locations for cleanup
+/home/hehe/cleanup_files/test_directory/Angela : 2592000
+/home/hehe/cleanup_files/test_directory/testfolder : 2592000
+
